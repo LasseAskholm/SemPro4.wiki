@@ -6,7 +6,7 @@
 * **For next time:** Aksel will take a look at Overleaf. Everyone will read our last semester group and supervisor contract and come with coments if needed
 * **Next meeting:** Friday 04-03-2022 10:00, at discord
 
-# Week 8 - 04-03-2022 
+# Week 9 - 04-03-2022 
 * **Place:** Discord
 * **Time:** 10:00 - 11:50
 * **Present:** Everyone
@@ -14,17 +14,25 @@
 * **For next time:** Aksel will setup Overleaf if possible. Everyone will read the documents available about the project.
 * **Next meeting:** Friday 11-03-2022 10:00, at discord
 
-# Week 9 - 11-03-2022 
+# Week 10 - 11-03-2022 
 * **Place:** Discord
 * **Time:** 10:00 - 12:00
 * **Present:** Everyone
 * **What was done:**  We talked about our thoughts on the project and deligated work for each member to write about in the project proposal. We had our last meeting with Kamul.
 * **Next meeting:** Friday 18-03-2022 10:00, at discord
 
-# Week 10 - 18-03-2022 
+# Week 11 - 18-03-2022 
 * **Place:** Discord
 * **Time:** 10:00 - 11:20
 * **Present:** Everyone
 * **What was done:**  We had our first meeting with our new suporvisor. We made a review of the project proposal from group 4.
 * **For next time:**  We read the review we got from group 4 and implement any improvements we see as necessary for the project
 * **Next meeting:** Friday 23-03-2022 10:00, at discord
+
+# Week 12 - 25-03-2022 
+* **Place:** Discord
+* **Time:** 09:45 - 12:15
+* **Present:** Everyone
+* **What was done:**  We had a meeting with our suporvisor about feedback on our project proposal. Everyone implemented the feedback in their sections. We delivered the project proposal
+* **For next time:**  We read all the documents for the project and we make some thoughts about the architecture of our system.
+* **Next meeting:** Friday 01-04-2022 10:00, at discord

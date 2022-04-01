@@ -36,3 +36,11 @@
 * **What was done:**  We had a meeting with our suporvisor about feedback on our project proposal. Everyone implemented the feedback in their sections. We delivered the project proposal
 * **For next time:**  We read all the documents for the project and we make some thoughts about the architecture of our system.
 * **Next meeting:** Friday 01-04-2022 10:00, at discord
+
+# Week 13 - 01-04-2022 
+* **Place:** Discord
+* **Time:** 10:00 - 12:20
+* **Present:** Everyone
+* **What was done:**  The plan was to start on making different diagrams and start a bit on the theory section of the report. Requirements Diagram - Tarik, State Machine Diagram - Christian, Use Case Diagram - Rasmus, Block diagram - Aksel, Theory - Lasse.
+* **For next time:**
+* **Next meeting:** Friday 08-04-2022 12:30, at school for presentation of the lab

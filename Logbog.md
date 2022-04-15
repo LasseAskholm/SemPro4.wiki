@@ -44,3 +44,11 @@
 * **What was done:**  The plan was to start on making different diagrams and start a bit on the theory section of the report. Requirements Diagram - Tarik, State Machine Diagram - Christian, Use Case Diagram - Rasmus, Block diagram - Aksel, Theory - Lasse.
 * **For next time:**
 * **Next meeting:** Friday 08-04-2022 12:30, at school for presentation of the lab
+
+# Week 14 - 08-04-2022 
+* **Place:** School
+* **Time:** 12:30 - 14
+* **Present:** Everyone
+* **What was done:**  We had a talk about, what our plan was for the following weeks
+* **For next time:** decided to setup the project on our computers until next meeting
+* **Next meeting:** Friday 15-04-2022 10:00, Discord

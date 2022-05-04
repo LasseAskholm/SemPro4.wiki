@@ -52,3 +52,27 @@
 * **What was done:**  We had a talk about, what our plan was for the following weeks
 * **For next time:** decided to setup the project on our computers until next meeting
 * **Next meeting:** Friday 15-04-2022 10:00, Discord
+
+# Week 17 - 25-04-2022 
+* **Place:** discord
+* **Time:** 10 - 12
+* **Present:** Everyone
+* **What was done:**  We got the project set up in github and deligated the work between the group members
+* **For next time:** Rasmus takes a look into REST, Lasse takes a look into SOAP and Christian takes a look into XQTT.
+* **Next meeting:** Friday 27-04-2022 10:00, Discord
+
+# Week 17 - 27-04-2022 
+* **Place:** discord
+* **Time:** 10 - 12
+* **Present:** Everyone
+* **What was done:**  We tried to produce some code for the different protocols.
+* **For next time:** 
+* **Next meeting:** Friday 29-04-2022 10:00, Discord
+
+# Week 17 - 27-04-2022 
+* **Place:** discord
+* **Time:** 10 - 12
+* **Present:** Everyone
+* **What was done:**  We had a meeting with our supervisor. Rasmus and Tarik worked on REST and the rest worked on UI.
+* **For next time:** 
+* **Next meeting:** Friday 29-04-2022 10:00, Discord

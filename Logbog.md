@@ -67,12 +67,20 @@
 * **Present:** Everyone
 * **What was done:**  We tried to produce some code for the different protocols.
 * **For next time:** 
-* **Next meeting:** Friday 29-04-2022 10:00, Discord
+* **Next meeting:** Friday 06-05-2022 10:00, Discord
 
-# Week 17 - 27-04-2022 
+# Week 18 - 06-05-2022 
+* **Place:** discord
+* **Time:** 10 - 14
+* **Present:** Everyone but Rasmus
+* **What was done:**  We had a meeting with our supervisor. Worked on solutions to make our system more componentbased and for the protocols to "speak" together.
+* **For next time:** 
+* **Next meeting:** Friday 12-05-2022 10:00, Discord
+
+# Week 19 - 12-05-2022 
 * **Place:** discord
 * **Time:** 10 - 12
 * **Present:** Everyone
-* **What was done:**  We had a meeting with our supervisor. Rasmus and Tarik worked on REST and the rest worked on UI.
+* **What was done:**  Rasmus and Tarik worked on commands for the AGV, the rest worked on a solution for the protocols to be called.
 * **For next time:** 
-* **Next meeting:** Friday 29-04-2022 10:00, Discord
+* **Next meeting:** Friday 13-05-2022 10:00, Discord

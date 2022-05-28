@@ -139,7 +139,7 @@
 * **What was done:**  We got the feedback from our supervisor and decided on which parts we wanted to change. In general the feedback was about our setup of the raport being a bit weird, so we changed it.
 * **Next meeting:** Saturday 28-05-2022 10:00, Discord
 
-# Week 21 - 27-05-2022 
+# Week 21 - 28-05-2022 
 * **Place:** discord
 * **Time:** 10 - 11
 * **Present:** Aksel and Tarik missing
